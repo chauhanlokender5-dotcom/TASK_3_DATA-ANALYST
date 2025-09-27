@@ -36,4 +36,3 @@ Tableau mockup:
 Run `pytest`
 
 ---
-Generated on 2025-09-27
